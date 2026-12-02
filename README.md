@@ -17,7 +17,7 @@ Upload the original PDF files to the repository root using these exact names:
 - `RSCrevision.pdf`
 - `Digital_Customs_Myanmar_Working_Paper.pdf`
 
-The research page checks whether each PDF is served before showing the download link. Until then, visitors can request the manuscript by email. To update a draft, replace the corresponding PDF without changing its filename.
+The research page checks whether each PDF is served before showing the download link. Until then, no download link is displayed. To update a draft, replace the corresponding PDF without changing its filename.
 
 The site intentionally uses plain HTML/CSS rather than a Jekyll theme so it remains easy to edit and maintain.
 
