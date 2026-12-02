@@ -72,7 +72,7 @@ a:hover { text-decoration: underline; }
 }
 .chinese-name { margin: 2px 0 14px; color: var(--muted); }
 .sidebar-role { color: var(--muted); margin: 0 0 16px; font-size: .95rem; }
-.contact-list { list-style: none; padding: 0; margin: 0 0 18px; }
+.contact-list { list-style: none; padding: 0; margin: 14px 0 18px; }
 .contact-list li { margin: 5px 0; }
 .pdf-link {
   display: inline-block;
