@@ -37,20 +37,23 @@
         <p class="entry-title">Rural School Consolidation, Parental Work, and Migration Scope in China</p>
         <p class="entry-meta">Yuchen Bie · Working paper · December 2026</p>
         <p>
-          This paper studies how the spatial reorganization of public education shapes household labor allocation. Evidence from retrospective work histories, household surveys, and population censuses points to a shift toward nonfarm wage employment, higher schooling expenses driven primarily by food and lodging, and employment and residential adjustments concentrated close to home.
+          When village schools close, rural households may need more cash to educate their children while facing new constraints on where parents can work. Following school consolidation in China, parents become more likely to engage in nonfarm wage employment. Schooling expenses rise primarily through food and lodging rather than tuition. Yet the employment response remains local: parents are 12.8 percentage points more likely to report nonfarm work within their home township and 5.6 points less likely to work outside it in matched household comparisons. Residential adjustments are also concentrated nearby, with greater school losses associated with increased within-county migration from villages to towns.
         </p>
-        <p><a class="pdf-link" href="./RSCrevision.pdf" data-paper-pdf hidden>PDF</a> <a data-paper-fallback href="mailto:yuchan.pieh@gmail.com?subject=Rural%20School%20Consolidation%20working%20paper">Request manuscript</a></p>
-        <p class="entry-note">
-          Earlier versions presented at the Second Undergraduate Forum on New Structural Economics, Peking University (April 2026), and the Second National Undergraduate Forum on Labor Economics and Management, Renmin University of China (May 2026).
-        </p>
+        <p hidden><a class="pdf-link" href="./RSCrevision.pdf" data-paper-pdf>PDF</a></p>
       </div>
       <div class="entry" id="digital-customs">
         <p class="entry-title">Digital Customs and Export Participation: Evidence from Myanmar</p>
         <p class="entry-meta">Yuchen Bie, Kay Khaing Chaw, and Cong Peng · Working paper · December 2026</p>
         <p>
-          Using administrative export records from 2012 to 2025, we study the staggered adoption of digital customs across Myanmar. Recorded activity rises within gate–product pairs relative to estimated pre-adoption trends, with repeat exporter relationships accounting for roughly three quarters of the first-year participation increase. Aggregate export value is less precisely estimated, and the data do not distinguish trade creation from reporting and routing changes.
+          Digital customs can lower the recurring administrative costs of exporting, changing how often firms return to a market rather than simply attracting new exporters. In Myanmar, recorded export activity and exporter participation rise within gate–product pairs relative to pre-adoption trends. Roughly three quarters of the first-year increase in recorded participation comes from exporters that declared the same product at the same gate in the preceding year. Aggregate export value is less precisely estimated, leaving open the extent of genuine trade creation versus changes in reporting and routing.
         </p>
-        <p><a class="pdf-link" href="./Digital_Customs_Myanmar_Working_Paper.pdf" data-paper-pdf hidden>PDF</a> <a data-paper-fallback href="mailto:yuchan.pieh@gmail.com?subject=Digital%20Customs%20working%20paper">Request manuscript</a></p>
+        <p hidden><a class="pdf-link" href="./Digital_Customs_Myanmar_Working_Paper.pdf" data-paper-pdf>PDF</a></p>
+      </div>
+
+      <h3>Presentations</h3>
+      <div class="entry">
+        <p class="entry-title">Rural School Consolidation</p>
+        <p class="entry-note">Second Undergraduate Forum on New Structural Economics, Peking University (April 2026); Second National Undergraduate Forum on Labor Economics and Management, Renmin University of China (May 2026).</p>
       </div>
 
       <h3>Funded Project</h3>
@@ -96,11 +99,9 @@
       try {
         const response = await fetch(link.href, { method: 'HEAD', cache: 'no-cache' });
         if (response.ok && (response.headers.get('content-type') || '').includes('application/pdf')) {
-          link.hidden = false;
-          const fallback = link.parentElement.querySelector('[data-paper-fallback]');
-          if (fallback) fallback.hidden = true;
+          link.parentElement.hidden = false;
         }
-      } catch (_) { /* Keep the manuscript request link available. */ }
+      } catch (_) { /* Leave the download link hidden until the file is available. */ }
     });
   </script>
 </body>
