@@ -21,7 +21,7 @@
 
   <main class="page-shell">
     <aside class="sidebar">
-      <img class="profile-photo" src="./atVCV.jpg" alt="Cartoon portrait of Yuchen Bie">
+      <img class="profile-photo" src="./atVCV.jpg" alt="Portrait of Yuchen Bie">
       <h1>Yuchen Bie</h1>
       <p class="sidebar-role">Undergraduate Student in Economics<br>Shandong University</p>
       <ul class="contact-list">
@@ -32,16 +32,25 @@
     <article class="content">
       <h2>Research</h2>
 
-      <h3>Working Paper</h3>
-      <div class="entry">
-        <p class="entry-title">Rural School Consolidation and Parental Migration in China</p>
-        <p class="entry-meta">Working paper</p>
+      <h3>Working Papers</h3>
+      <div class="entry" id="rural-school-consolidation">
+        <p class="entry-title">Rural School Consolidation, Parental Work, and Migration Scope in China</p>
+        <p class="entry-meta">Yuchen Bie · Working paper · December 2026</p>
         <p>
-          Studies how changes in the accessibility of rural public education affect household migration decisions in China, with a focus on parental mobility and household spatial arrangements during rural school consolidation.
+          This paper studies how the spatial reorganization of public education shapes household labor allocation. Evidence from retrospective work histories, household surveys, and population censuses points to a shift toward nonfarm wage employment, higher schooling expenses driven primarily by food and lodging, and employment and residential adjustments concentrated close to home.
         </p>
+        <p><a class="pdf-link" href="./RSCrevision.pdf" data-paper-pdf hidden>PDF</a> <a data-paper-fallback href="mailto:yuchan.pieh@gmail.com?subject=Rural%20School%20Consolidation%20working%20paper">Request manuscript</a></p>
         <p class="entry-note">
-          Presented at the Second Undergraduate Forum on New Structural Economics, Peking University (April 2026), and the Second National Undergraduate Forum on Labor Economics and Management, Renmin University of China (May 2026).
+          Earlier versions presented at the Second Undergraduate Forum on New Structural Economics, Peking University (April 2026), and the Second National Undergraduate Forum on Labor Economics and Management, Renmin University of China (May 2026).
         </p>
+      </div>
+      <div class="entry" id="digital-customs">
+        <p class="entry-title">Digital Customs and Export Participation: Evidence from Myanmar</p>
+        <p class="entry-meta">Yuchen Bie, Kay Khaing Chaw, and Cong Peng · Working paper · December 2026</p>
+        <p>
+          Using administrative export records from 2012 to 2025, we study the staggered adoption of digital customs across Myanmar. Recorded activity rises within gate–product pairs relative to estimated pre-adoption trends, with repeat exporter relationships accounting for roughly three quarters of the first-year participation increase. Aggregate export value is less precisely estimated, and the data do not distinguish trade creation from reporting and routing changes.
+        </p>
+        <p><a class="pdf-link" href="./Digital_Customs_Myanmar_Working_Paper.pdf" data-paper-pdf hidden>PDF</a> <a data-paper-fallback href="mailto:yuchan.pieh@gmail.com?subject=Digital%20Customs%20working%20paper">Request manuscript</a></p>
       </div>
 
       <h3>Independent / Funded Project</h3>
@@ -52,7 +61,47 @@
           Examines local-government debt allocation and the provision of basic public services under fiscal decentralization, with attention to equal access to services for residents and spatial heterogeneity in policy effects.
         </p>
       </div>
+
+      <h3>Research Experience</h3>
+      <div class="entry">
+        <p class="entry-title">National School of Development, Peking University</p>
+        <p class="entry-meta">Research Assistant to Huayu Xu · September 2026–present</p>
+        <p>Research in labor and organizations; auditing doctoral-level courses in economics.</p>
+      </div>
+      <div class="entry">
+        <p class="entry-title">National School of Development, Peking University</p>
+        <p class="entry-meta">Research Assistant to Cong Peng · August 2025–present</p>
+        <p>International trade, customs digitalization, and administrative trade data.</p>
+      </div>
+      <div class="entry">
+        <p class="entry-title">Shandong University</p>
+        <p class="entry-meta">Research Assistant to Yuhan Cheng · May 2026–present</p>
+        <p>Computational methods for economic and financial research, including graph learning, systemic risk, and fiscal risk prediction.</p>
+      </div>
+      <div class="entry">
+        <p class="entry-title">Washington University in St. Louis / Peking University</p>
+        <p class="entry-meta">Research Assistant to Hugh Wu and Huayu Xu · November 2024–November 2026</p>
+        <p>Field experiments, employee data analysis, and research on large language models in online sales.</p>
+      </div>
+      <div class="entry">
+        <p class="entry-title">University of British Columbia</p>
+        <p class="entry-meta">Visiting International Research Student · July–August 2025</p>
+        <p>Worked with Qingshi Tu on applications of machine learning and natural language processing to sustainability research.</p>
+      </div>
     </article>
   </main>
+  <script>
+    // Show download links only when the corresponding manuscript has been uploaded.
+    document.querySelectorAll('[data-paper-pdf]').forEach(async (link) => {
+      try {
+        const response = await fetch(link.href, { method: 'HEAD', cache: 'no-cache' });
+        if (response.ok && (response.headers.get('content-type') || '').includes('application/pdf')) {
+          link.hidden = false;
+          const fallback = link.parentElement.querySelector('[data-paper-fallback]');
+          if (fallback) fallback.hidden = true;
+        }
+      } catch (_) { /* Keep the manuscript request link available. */ }
+    });
+  </script>
 </body>
 </html>

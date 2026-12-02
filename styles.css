@@ -127,3 +127,6 @@ a:hover { text-decoration: underline; }
   .cv-row { grid-template-columns: 1fr; gap: 2px; }
   .cv-date { margin-top: -3px; }
 }
+
+/* Keep conditional manuscript links hidden until their PDFs are available. */
+[hidden] { display: none !important; }
