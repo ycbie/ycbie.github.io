@@ -7,6 +7,7 @@ A lightweight static academic homepage hosted with GitHub Pages.
 - `index.html` — homepage
 - `research.html` — working papers and research experience
 - `cv.html` — education and academic background
+- `miscellaneous.html` — personal and educational journey
 - `profile.svg` — profile image wrapper
 - `styles.css` — shared minimal academic styling
 

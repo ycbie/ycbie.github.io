@@ -119,7 +119,7 @@ a:hover { text-decoration: underline; }
 
 @media (max-width: 760px) {
   .masthead-inner { align-items: flex-start; padding: 14px 0; flex-direction: column; gap: 4px; }
-  .site-nav { gap: 18px; }
+  .site-nav { gap: 8px 18px; flex-wrap: wrap; }
   .site-nav a { padding: 7px 0 8px; }
   .page-shell { grid-template-columns: 1fr; gap: 34px; margin-top: 32px; }
   .sidebar { position: static; }
